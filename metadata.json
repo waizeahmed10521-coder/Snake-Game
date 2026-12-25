@@ -1,0 +1,6 @@
+{
+  "name": "Serpent — Classic Snake Game",
+  "description": "A tactile, responsive Snake game with three difficulty levels, progressive speed scaling, sound effects, pause controls, and saved high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
